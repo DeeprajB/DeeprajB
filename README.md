@@ -50,7 +50,7 @@ From a childhood in the UAE to a CS degree in Goa and now a Master's in AI at MT
   <a href="mailto:deeprajb012@gmail.com">
     <img src="https://img.shields.io/badge/Email-DeeprajB-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Deepraj" />
   </a>
-  <a href="https://www.linkedin.com/in/deepraj-bhosale-70b4ba194/">
+  <a href="https://www.linkedin.com/in/deeprajb/">
     <img src="https://img.shields.io/badge/LinkedIn-Deepraj%20Bhosale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
 </p>
