@@ -1,56 +1,28 @@
-## Hi there 👋
+# Deepraj Bhosale
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3AF7E6&width=640&lines=Full-Stack+Developer+%26+AI+Researcher;Flutter+Apps+%7C+Next.js+Web+%7C+FastAPI+Backend;Building+Human-Centered+Intelligent+Systems" alt="Typing animation introducing Deepraj Bhosale" />
-</p>
+Frontend Developer building intuitive, high-quality web experiences with React, Next.js and TypeScript.
 
-**Full Stack Developer · Flutter App Developer · Next/React Web Dev · FastAPI Backend Developer**
-MSc Artificial Intelligence student @ Munster Technological University
+Cork, Ireland · [Portfolio](https://deeprajb.vercel.app) · [LinkedIn](https://www.linkedin.com/in/deeprajb/) · [Email](mailto:deeprajb012@gmail.com)
 
-From a childhood in the UAE to a CS degree in Goa and now a Master's in AI at MTU Ireland, my journey reflects a global perspective on technology. I specialize in building intelligent systems and scalable software, fueled by a lifelong curiosity for how things work.
+### About
 
-> [!IMPORTANT]
-> Currently researching how Dynamic Graph Convolutional Networks can improve the efficiency of Motor Imagery Brain-Computer Interfaces (MI-BCI).
+I'm a software developer specialising in React, Next.js and TypeScript. I build responsive, data-driven web applications with a focus on usability, thoughtful UI architecture and maintainable code. My full-stack experience helps me connect great interfaces with the systems behind them.
 
-### ✨ Snapshot
+- Software Developer at Recurziv LLP (2023 – 2025), shipping web, desktop and mobile apps for clients
+- MSc in Artificial Intelligence, First Class Honours, Munster Technological University
+- Meta Front-End Developer Professional Certificate
 
-- 🧠 Research-driven engineer blending AI, brain-computer interfaces, and practical product delivery.
-- 🎓 Lifelong learner who enjoys mentoring teammates and refining craft.
+### Selected work
 
-### 🚀 Featured Work
+- **[Syncra](https://github.com/DeeprajB/syncra)**: real-time Kanban workspace for student teams, with live presence and role-based workspaces. Next.js, TypeScript, TanStack Query, Zustand, FastAPI, WebSockets.
+- **[Portfolio CMS](https://github.com/DeeprajB/Portfolio-Project)**: headless CMS with versioned, one-click publishing that powers [my portfolio](https://deeprajb.vercel.app). Next.js, TypeScript, Prisma, PostgreSQL, Clerk.
+- **[Stocky](https://github.com/DeeprajB/stocky)**: AI stock analysis app that turns market data into LLM-written reports. Next.js, TypeScript, HeroUI, OpenRouter.
+- **[Remindly](https://github.com/DeeprajB/remindly)**: cross-platform reminder app with real-time sync across devices. Flutter, Firebase, RevenueCat.
+- **[Prompty](https://github.com/DeeprajB/prompty)**: app for discovering and sharing AI prompts. Next.js, MongoDB, NextAuth.
 
-- [`Portfolio-Project`](https://github.com/DeeprajB/Portfolio-Project) – CMS-style portfolio admin built with Next.js 13, TypeScript, Prisma, Clerk, and FastAPI that powers dynamic portfolio iterations with rich content management and auto-generated APIs.
-- [`remindly`](https://github.com/DeeprajB/remindly) - A seamless, cross-platform reminder application with real-time synchronization, intelligent snoozing, and premium features.
-- [`Stocky`](https://github.com/DeeprajB/stocky) – AI-assisted stock prediction dashboard blending Massive API price feeds with OpenRouter LLM analysis via a modern Next.js 15, HeroUI, and Tailwind CSS interface.
-- [`Car Hire App`](https://github.com/DeeprajB/car_hire_app) – Responsive rental experience concept delivering multi-step booking flows and polished UI purely with HTML, CSS, and vanilla JS.
-- [`Prompty`](https://github.com/DeeprajB/prompty) – Prompt sharing community built on Next.js 13, MongoDB, Tailwind, and OAuth where users can create, refine, and browse AI prompts.
-- [`RecruitEase`](https://github.com/DeeprajB/RecruitEase-Study-Monk) – Study Monk assessment featuring a recruitment platform with candidate search, onboarding flows, and MERN-based backend integration.
-- [`NoteBuddy`](https://github.com/DeeprajB/NoteBuddy) – Full-stack note-taking app pairing a Quill.js editor with a MERN architecture and Chakra UI for a rich writing experience.
+### Stack
 
-### 🛠 Tech Stack
-
-| Domain                  | Highlights                                                                                                          |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **AI / ML**             | Numpy · Pandas · Scikit-learn · TensorFlow                                                                          |
-| **Backend**             | FastAPI · Node.js · MongoDB · SQL · PostgreSQL                                                                      |
-| **Frontend & Mobile**   | Flutter · Next.js · React.js · React Native · JavaScript · HTML · CSS                                               |
-| **Tooling & Platforms** | Prisma · Clerk · Tailwind CSS · shadcn/ui · Zustand · Cloudinary · Bun · Tiptap · TanStack Table · Axios · date-fns |
-
-### 🏆 Achievements & Community
-
-- 🥇 Meta Front-End Developer – Coursera (2023)
-- 🥈 Dev Cluster Hackathon – 2nd Prize for Baby&Me (2020)
-- 🥉 Inspirathon Hackathon – 3rd Prize for ClassBuddy (2021)
-- 📸 Girlscript Goa – Photography Lead
-- 🎭 Savishkaar (Goa College of Engineering Arts & Literature Club) – Assistant Technical Advisor
-
-### 🤝 Let's Connect
-
-<p>
-  <a href="mailto:deeprajb012@gmail.com">
-    <img src="https://img.shields.io/badge/Email-DeeprajB-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Deepraj" />
-  </a>
-  <a href="https://www.linkedin.com/in/deeprajb/">
-    <img src="https://img.shields.io/badge/LinkedIn-Deepraj%20Bhosale-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-</p>
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · shadcn/ui · TanStack Query · Zustand · Zod\
+**Backend:** Node.js · Express · FastAPI · PostgreSQL · MySQL · MongoDB · Prisma\
+**Mobile:** React Native · Flutter\
+**Tools:** Git · Docker · Vercel · Google Cloud · Figma
